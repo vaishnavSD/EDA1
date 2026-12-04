@@ -1,0 +1,1419 @@
+{
+  "total_rows": 2000000,
+  "unique_customers": 481901,
+  "total_revenue_incl_gst": 12410667521.425222,
+  "return_count": 300549,
+  "return_rate_pct": 15.02745,
+  "return_observed_rows": 2000000,
+  "returned_revenue_incl_gst": 1860552839.8787625,
+  "average_returned_row_revenue": 6190.514158685481,
+  "years": [
+    2022,
+    2023,
+    2024
+  ],
+  "covered_months": 36,
+  "category": {
+    "Sports": {
+      "rows": 250227,
+      "revenue": 1550296432.3998115,
+      "return_count": 37348,
+      "return_observed": 250227,
+      "returned_revenue": 232225998.93927196,
+      "delivery_sum": 1765917.0,
+      "delivery_count": 196325,
+      "rating_sum": 915295.4195140573,
+      "rating_count": 225010
+    },
+    "Electronics": {
+      "rows": 249847,
+      "revenue": 1553253893.5723674,
+      "return_count": 37854,
+      "return_observed": 249847,
+      "returned_revenue": 234013208.63344434,
+      "delivery_sum": 1761788.0,
+      "delivery_count": 195859,
+      "rating_sum": 914375.3139567605,
+      "rating_count": 224848
+    },
+    "Furniture": {
+      "rows": 249506,
+      "revenue": 1552822739.2616107,
+      "return_count": 37682,
+      "return_observed": 249506,
+      "returned_revenue": 234043788.5440407,
+      "delivery_sum": 1757985.0,
+      "delivery_count": 195268,
+      "rating_sum": 914509.7628769963,
+      "rating_count": 224731
+    },
+    "Books": {
+      "rows": 250007,
+      "revenue": 1545844385.0524619,
+      "return_count": 37443,
+      "return_observed": 250007,
+      "returned_revenue": 233319880.31031758,
+      "delivery_sum": 1761829.0,
+      "delivery_count": 196030,
+      "rating_sum": 914948.2491759438,
+      "rating_count": 224933
+    },
+    "Home": {
+      "rows": 249464,
+      "revenue": 1548527081.3967104,
+      "return_count": 37353,
+      "return_observed": 249464,
+      "returned_revenue": 231211216.94045502,
+      "delivery_sum": 1758889.0,
+      "delivery_count": 195399,
+      "rating_sum": 912946.2908121916,
+      "rating_count": 224463
+    },
+    "Groceries": {
+      "rows": 250168,
+      "revenue": 1553044088.9409707,
+      "return_count": 37723,
+      "return_observed": 250168,
+      "returned_revenue": 234256775.0141575,
+      "delivery_sum": 1766256.0,
+      "delivery_count": 195994,
+      "rating_sum": 915236.5645179618,
+      "rating_count": 225129
+    },
+    "Clothing": {
+      "rows": 250269,
+      "revenue": 1553645666.2408218,
+      "return_count": 37657,
+      "return_observed": 250269,
+      "returned_revenue": 230848843.65945777,
+      "delivery_sum": 1767727.0,
+      "delivery_count": 196422,
+      "rating_sum": 916099.6247867427,
+      "rating_count": 225112
+    },
+    "Beauty": {
+      "rows": 250512,
+      "revenue": 1553233234.560469,
+      "return_count": 37489,
+      "return_observed": 250512,
+      "returned_revenue": 230633127.8376173,
+      "delivery_sum": 1770942.0,
+      "delivery_count": 196676,
+      "rating_sum": 917133.5161870264,
+      "rating_count": 225520
+    }
+  },
+  "state": {
+    "KA": {
+      "rows": 200503,
+      "revenue": 1240076847.778499,
+      "return_count": 30152,
+      "return_observed": 200503,
+      "returned_revenue": 187479868.1006829,
+      "delivery_sum": 1413483.0,
+      "delivery_count": 157082,
+      "rating_sum": 734637.3905844592,
+      "rating_count": 180657
+    },
+    "TN": {
+      "rows": 199720,
+      "revenue": 1240311909.578493,
+      "return_count": 30456,
+      "return_observed": 199720,
+      "returned_revenue": 188451047.76890823,
+      "delivery_sum": 1410934.0,
+      "delivery_count": 156656,
+      "rating_sum": 730517.1417895891,
+      "rating_count": 179566
+    },
+    "MH": {
+      "rows": 299770,
+      "revenue": 1862976783.1772764,
+      "return_count": 44856,
+      "return_observed": 299770,
+      "returned_revenue": 277271511.85846466,
+      "delivery_sum": 2107571.0,
+      "delivery_count": 234570,
+      "rating_sum": 1096395.1504000304,
+      "rating_count": 269625
+    },
+    "HR": {
+      "rows": 100183,
+      "revenue": 623045189.8831412,
+      "return_count": 15073,
+      "return_observed": 100183,
+      "returned_revenue": 93842356.1186688,
+      "delivery_sum": 707363.0,
+      "delivery_count": 78633,
+      "rating_sum": 366824.6867064934,
+      "rating_count": 90164
+    },
+    "PN": {
+      "rows": 79759,
+      "revenue": 501034143.28282267,
+      "return_count": 11917,
+      "return_observed": 79759,
+      "returned_revenue": 74889683.75866252,
+      "delivery_sum": 562806.0,
+      "delivery_count": 62630,
+      "rating_sum": 291906.1718094182,
+      "rating_count": 71767
+    },
+    "Others": {
+      "rows": 159672,
+      "revenue": 987225741.9579102,
+      "return_count": 23898,
+      "return_observed": 159672,
+      "returned_revenue": 146811830.66173768,
+      "delivery_sum": 1129501.0,
+      "delivery_count": 125152,
+      "rating_sum": 584786.73634699,
+      "rating_count": 143802
+    },
+    "WB": {
+      "rows": 119723,
+      "revenue": 742665622.4954621,
+      "return_count": 17981,
+      "return_observed": 119723,
+      "returned_revenue": 111567915.09095167,
+      "delivery_sum": 843242.0,
+      "delivery_count": 93753,
+      "rating_sum": 438524.288921647,
+      "rating_count": 107734
+    },
+    "AP": {
+      "rows": 159790,
+      "revenue": 990284966.568244,
+      "return_count": 23985,
+      "return_observed": 159790,
+      "returned_revenue": 148678327.3114232,
+      "delivery_sum": 1130102.0,
+      "delivery_count": 125315,
+      "rating_sum": 585134.3177376703,
+      "rating_count": 143902
+    },
+    "DL": {
+      "rows": 239833,
+      "revenue": 1490434874.5977066,
+      "return_count": 36178,
+      "return_observed": 239833,
+      "returned_revenue": 222480530.00054467,
+      "delivery_sum": 1692254.0,
+      "delivery_count": 187975,
+      "rating_sum": 878354.5234692933,
+      "rating_count": 215935
+    },
+    "GJ": {
+      "rows": 160119,
+      "revenue": 992610579.0979878,
+      "return_count": 23882,
+      "return_observed": 160119,
+      "returned_revenue": 147624238.90728086,
+      "delivery_sum": 1130095.0,
+      "delivery_count": 125676,
+      "rating_sum": 586324.4491660959,
+      "rating_count": 144113
+    },
+    "RJ": {
+      "rows": 60446,
+      "revenue": 377928954.0688496,
+      "return_count": 9168,
+      "return_observed": 60446,
+      "returned_revenue": 57625033.46704739,
+      "delivery_sum": 426010.0,
+      "delivery_count": 47380,
+      "rating_sum": 221237.67033972382,
+      "rating_count": 54393
+    },
+    "UP": {
+      "rows": 160478,
+      "revenue": 991242525.2655131,
+      "return_count": 23969,
+      "return_observed": 160478,
+      "returned_revenue": 148019308.96334678,
+      "delivery_sum": 1133160.0,
+      "delivery_count": 126004,
+      "rating_sum": 586019.15412763,
+      "rating_count": 144012
+    },
+    "MP": {
+      "rows": 60004,
+      "revenue": 370829383.67331576,
+      "return_count": 9034,
+      "return_observed": 60004,
+      "returned_revenue": 55811187.87104289,
+      "delivery_sum": 424812.0,
+      "delivery_count": 47147,
+      "rating_sum": 219883.06042863987,
+      "rating_count": 54076
+    }
+  },
+  "segment": {
+    "Premium": {
+      "rows": 667705,
+      "revenue": 4140112526.964103,
+      "return_count": 100093,
+      "return_observed": 667705,
+      "returned_revenue": 622607317.3275354,
+      "delivery_sum": 4710401.0,
+      "delivery_count": 523249,
+      "rating_sum": 2442354.571391886,
+      "rating_count": 600540
+    },
+    "Basic": {
+      "rows": 666584,
+      "revenue": 4141555232.22339,
+      "return_count": 100434,
+      "return_observed": 666584,
+      "returned_revenue": 621049027.4849329,
+      "delivery_sum": 4697550.0,
+      "delivery_count": 522463,
+      "rating_sum": 2441877.1092250533,
+      "rating_count": 600413
+    },
+    "Standard": {
+      "rows": 665711,
+      "revenue": 4128999762.2377276,
+      "return_count": 100022,
+      "return_observed": 665711,
+      "returned_revenue": 616896495.066294,
+      "delivery_sum": 4703382.0,
+      "delivery_count": 522261,
+      "rating_sum": 2436313.0612107413,
+      "rating_count": 598793
+    }
+  },
+  "payment": {
+    "Wallet": {
+      "rows": 333025,
+      "revenue": 2069430249.6865087,
+      "return_count": 50077,
+      "return_observed": 333025,
+      "returned_revenue": 308884414.51530576,
+      "delivery_sum": 2347461.0,
+      "delivery_count": 261027,
+      "rating_sum": 1218866.9461578683,
+      "rating_count": 299730
+    },
+    "COD": {
+      "rows": 334121,
+      "revenue": 2082625561.3300202,
+      "return_count": 50343,
+      "return_observed": 334121,
+      "returned_revenue": 314095059.3295704,
+      "delivery_sum": 2359544.0,
+      "delivery_count": 262134,
+      "rating_sum": 1222935.255914533,
+      "rating_count": 300691
+    },
+    "UPI": {
+      "rows": 333551,
+      "revenue": 2071504107.5333874,
+      "return_count": 49820,
+      "return_observed": 333551,
+      "returned_revenue": 308340513.1673542,
+      "delivery_sum": 2354480.0,
+      "delivery_count": 261519,
+      "rating_sum": 1221647.6572870465,
+      "rating_count": 300477
+    },
+    "Net Banking": {
+      "rows": 332615,
+      "revenue": 2060395334.4149199,
+      "return_count": 50251,
+      "return_observed": 332615,
+      "returned_revenue": 310962208.1630929,
+      "delivery_sum": 2345931.0,
+      "delivery_count": 260467,
+      "rating_sum": 1217110.7638112607,
+      "rating_count": 299241
+    },
+    "Card": {
+      "rows": 333266,
+      "revenue": 2067639299.710654,
+      "return_count": 49930,
+      "return_observed": 333266,
+      "returned_revenue": 308053216.9751667,
+      "delivery_sum": 2352055.0,
+      "delivery_count": 261350,
+      "rating_sum": 1219284.5811508293,
+      "rating_count": 299608
+    },
+    "Unknown": {
+      "rows": 333422,
+      "revenue": 2059072968.7497327,
+      "return_count": 50128,
+      "return_observed": 333422,
+      "returned_revenue": 310217427.728272,
+      "delivery_sum": 2351862.0,
+      "delivery_count": 261476,
+      "rating_sum": 1220699.537506142,
+      "rating_count": 299999
+    }
+  },
+  "monthly": {
+    "2022-01": {
+      "revenue": 349433235.26139563,
+      "rows": 56630.0,
+      "returns": 8516.0,
+      "return_observed": 56630.0
+    },
+    "2022-02": {
+      "revenue": 317260448.3614746,
+      "rows": 51049.0,
+      "returns": 7737.0,
+      "return_observed": 51049.0
+    },
+    "2022-03": {
+      "revenue": 351389934.0270293,
+      "rows": 56675.0,
+      "returns": 8585.0,
+      "return_observed": 56675.0
+    },
+    "2022-04": {
+      "revenue": 335948288.2524227,
+      "rows": 54567.0,
+      "returns": 8110.0,
+      "return_observed": 54567.0
+    },
+    "2022-05": {
+      "revenue": 354659305.37034816,
+      "rows": 56990.0,
+      "returns": 8670.0,
+      "return_observed": 56990.0
+    },
+    "2022-06": {
+      "revenue": 342141143.56475866,
+      "rows": 54739.0,
+      "returns": 8285.0,
+      "return_observed": 54739.0
+    },
+    "2022-07": {
+      "revenue": 352824719.06266135,
+      "rows": 56781.0,
+      "returns": 8479.0,
+      "return_observed": 56781.0
+    },
+    "2022-08": {
+      "revenue": 350425093.78204894,
+      "rows": 56613.0,
+      "returns": 8568.0,
+      "return_observed": 56613.0
+    },
+    "2022-09": {
+      "revenue": 346513985.06650156,
+      "rows": 54724.0,
+      "returns": 8367.0,
+      "return_observed": 54724.0
+    },
+    "2022-10": {
+      "revenue": 350713005.9392749,
+      "rows": 56730.0,
+      "returns": 8426.0,
+      "return_observed": 56730.0
+    },
+    "2022-11": {
+      "revenue": 336510310.7208328,
+      "rows": 54502.0,
+      "returns": 8266.0,
+      "return_observed": 54502.0
+    },
+    "2022-12": {
+      "revenue": 349893214.4709451,
+      "rows": 56100.0,
+      "returns": 8305.0,
+      "return_observed": 56100.0
+    },
+    "2023-01": {
+      "revenue": 355435764.62831116,
+      "rows": 56730.0,
+      "returns": 8454.0,
+      "return_observed": 56730.0
+    },
+    "2023-02": {
+      "revenue": 315849241.15804994,
+      "rows": 51186.0,
+      "returns": 7646.0,
+      "return_observed": 51186.0
+    },
+    "2023-03": {
+      "revenue": 350742937.252744,
+      "rows": 56288.0,
+      "returns": 8435.0,
+      "return_observed": 56288.0
+    },
+    "2023-04": {
+      "revenue": 337815920.81635576,
+      "rows": 54481.0,
+      "returns": 8030.0,
+      "return_observed": 54481.0
+    },
+    "2023-05": {
+      "revenue": 352354648.7819934,
+      "rows": 56597.0,
+      "returns": 8488.0,
+      "return_observed": 56597.0
+    },
+    "2023-06": {
+      "revenue": 338047904.64614177,
+      "rows": 54805.0,
+      "returns": 8279.0,
+      "return_observed": 54805.0
+    },
+    "2023-07": {
+      "revenue": 352439702.1057208,
+      "rows": 56877.0,
+      "returns": 8489.0,
+      "return_observed": 56877.0
+    },
+    "2023-08": {
+      "revenue": 345179333.8954872,
+      "rows": 56428.0,
+      "returns": 8353.0,
+      "return_observed": 56428.0
+    },
+    "2023-09": {
+      "revenue": 339666204.33534646,
+      "rows": 54818.0,
+      "returns": 8270.0,
+      "return_observed": 54818.0
+    },
+    "2023-10": {
+      "revenue": 353420403.29363424,
+      "rows": 56669.0,
+      "returns": 8649.0,
+      "return_observed": 56669.0
+    },
+    "2023-11": {
+      "revenue": 337695231.4295652,
+      "rows": 54888.0,
+      "returns": 8210.0,
+      "return_observed": 54888.0
+    },
+    "2023-12": {
+      "revenue": 350566084.8733518,
+      "rows": 56770.0,
+      "returns": 8567.0,
+      "return_observed": 56770.0
+    },
+    "2024-01": {
+      "revenue": 355237022.5989635,
+      "rows": 56710.0,
+      "returns": 8538.0,
+      "return_observed": 56710.0
+    },
+    "2024-02": {
+      "revenue": 328873265.6357001,
+      "rows": 52835.0,
+      "returns": 7969.0,
+      "return_observed": 52835.0
+    },
+    "2024-03": {
+      "revenue": 355266313.12660563,
+      "rows": 56763.0,
+      "returns": 8593.0,
+      "return_observed": 56763.0
+    },
+    "2024-04": {
+      "revenue": 338134716.5652624,
+      "rows": 54689.0,
+      "returns": 7987.0,
+      "return_observed": 54689.0
+    },
+    "2024-05": {
+      "revenue": 349236296.65586716,
+      "rows": 56440.0,
+      "returns": 8642.0,
+      "return_observed": 56440.0
+    },
+    "2024-06": {
+      "revenue": 339918835.0844063,
+      "rows": 54434.0,
+      "returns": 7954.0,
+      "return_observed": 54434.0
+    },
+    "2024-07": {
+      "revenue": 345048907.117306,
+      "rows": 56574.0,
+      "returns": 8521.0,
+      "return_observed": 56574.0
+    },
+    "2024-08": {
+      "revenue": 352294869.9952102,
+      "rows": 56517.0,
+      "returns": 8412.0,
+      "return_observed": 56517.0
+    },
+    "2024-09": {
+      "revenue": 335063660.09073424,
+      "rows": 54595.0,
+      "returns": 8290.0,
+      "return_observed": 54595.0
+    },
+    "2024-10": {
+      "revenue": 354257915.5299405,
+      "rows": 56284.0,
+      "returns": 8648.0,
+      "return_observed": 56284.0
+    },
+    "2024-11": {
+      "revenue": 340444888.42543125,
+      "rows": 54776.0,
+      "returns": 8223.0,
+      "return_observed": 54776.0
+    },
+    "2024-12": {
+      "revenue": 349964769.50339884,
+      "rows": 56746.0,
+      "returns": 8588.0,
+      "return_observed": 56746.0
+    }
+  },
+  "weekday_rows": {
+    "Tuesday": 286028,
+    "Monday": 286557,
+    "Thursday": 285810,
+    "Friday": 284677,
+    "Wednesday": 284088,
+    "Saturday": 286288,
+    "Sunday": 286552
+  },
+  "return_reasons": [
+    {
+      "category": "Electronics",
+      "reason": "Better Price Found",
+      "count": 6446
+    },
+    {
+      "category": "Clothing",
+      "reason": "Changed Mind",
+      "count": 6380
+    },
+    {
+      "category": "Electronics",
+      "reason": "Quality Issue",
+      "count": 6376
+    },
+    {
+      "category": "Groceries",
+      "reason": "Size Mismatch",
+      "count": 6374
+    },
+    {
+      "category": "Books",
+      "reason": "Changed Mind",
+      "count": 6365
+    },
+    {
+      "category": "Beauty",
+      "reason": "Wrong Item",
+      "count": 6352
+    },
+    {
+      "category": "Groceries",
+      "reason": "Quality Issue",
+      "count": 6351
+    },
+    {
+      "category": "Clothing",
+      "reason": "Wrong Item",
+      "count": 6347
+    },
+    {
+      "category": "Groceries",
+      "reason": "Wrong Item",
+      "count": 6326
+    },
+    {
+      "category": "Beauty",
+      "reason": "Defective",
+      "count": 6318
+    },
+    {
+      "category": "Furniture",
+      "reason": "Better Price Found",
+      "count": 6314
+    },
+    {
+      "category": "Furniture",
+      "reason": "Changed Mind",
+      "count": 6313
+    },
+    {
+      "category": "Books",
+      "reason": "Size Mismatch",
+      "count": 6302
+    },
+    {
+      "category": "Home",
+      "reason": "Size Mismatch",
+      "count": 6301
+    },
+    {
+      "category": "Groceries",
+      "reason": "Better Price Found",
+      "count": 6299
+    },
+    {
+      "category": "Furniture",
+      "reason": "Wrong Item",
+      "count": 6294
+    },
+    {
+      "category": "Furniture",
+      "reason": "Size Mismatch",
+      "count": 6292
+    },
+    {
+      "category": "Books",
+      "reason": "Better Price Found",
+      "count": 6291
+    },
+    {
+      "category": "Electronics",
+      "reason": "Size Mismatch",
+      "count": 6286
+    },
+    {
+      "category": "Electronics",
+      "reason": "Wrong Item",
+      "count": 6276
+    },
+    {
+      "category": "Home",
+      "reason": "Defective",
+      "count": 6276
+    },
+    {
+      "category": "Sports",
+      "reason": "Changed Mind",
+      "count": 6271
+    },
+    {
+      "category": "Beauty",
+      "reason": "Better Price Found",
+      "count": 6268
+    },
+    {
+      "category": "Home",
+      "reason": "Changed Mind",
+      "count": 6268
+    },
+    {
+      "category": "Sports",
+      "reason": "Quality Issue",
+      "count": 6245
+    },
+    {
+      "category": "Sports",
+      "reason": "Defective",
+      "count": 6243
+    },
+    {
+      "category": "Clothing",
+      "reason": "Size Mismatch",
+      "count": 6240
+    },
+    {
+      "category": "Clothing",
+      "reason": "Defective",
+      "count": 6238
+    },
+    {
+      "category": "Clothing",
+      "reason": "Quality Issue",
+      "count": 6238
+    },
+    {
+      "category": "Furniture",
+      "reason": "Defective",
+      "count": 6237
+    },
+    {
+      "category": "Electronics",
+      "reason": "Defective",
+      "count": 6236
+    },
+    {
+      "category": "Electronics",
+      "reason": "Changed Mind",
+      "count": 6234
+    },
+    {
+      "category": "Furniture",
+      "reason": "Quality Issue",
+      "count": 6232
+    },
+    {
+      "category": "Sports",
+      "reason": "Better Price Found",
+      "count": 6227
+    },
+    {
+      "category": "Home",
+      "reason": "Quality Issue",
+      "count": 6218
+    },
+    {
+      "category": "Clothing",
+      "reason": "Better Price Found",
+      "count": 6214
+    },
+    {
+      "category": "Beauty",
+      "reason": "Size Mismatch",
+      "count": 6196
+    },
+    {
+      "category": "Sports",
+      "reason": "Size Mismatch",
+      "count": 6195
+    },
+    {
+      "category": "Groceries",
+      "reason": "Defective",
+      "count": 6194
+    },
+    {
+      "category": "Books",
+      "reason": "Defective",
+      "count": 6184
+    },
+    {
+      "category": "Beauty",
+      "reason": "Quality Issue",
+      "count": 6180
+    },
+    {
+      "category": "Home",
+      "reason": "Wrong Item",
+      "count": 6180
+    },
+    {
+      "category": "Groceries",
+      "reason": "Changed Mind",
+      "count": 6179
+    },
+    {
+      "category": "Beauty",
+      "reason": "Changed Mind",
+      "count": 6175
+    },
+    {
+      "category": "Books",
+      "reason": "Quality Issue",
+      "count": 6170
+    },
+    {
+      "category": "Sports",
+      "reason": "Wrong Item",
+      "count": 6167
+    },
+    {
+      "category": "Books",
+      "reason": "Wrong Item",
+      "count": 6131
+    },
+    {
+      "category": "Home",
+      "reason": "Better Price Found",
+      "count": 6110
+    }
+  ],
+  "return_days_distribution": {
+    "3": 10784,
+    "4": 10897,
+    "5": 10768,
+    "6": 10833,
+    "7": 10603,
+    "8": 10737,
+    "9": 10707,
+    "10": 10778,
+    "11": 10702,
+    "12": 10664,
+    "13": 10631,
+    "14": 10879,
+    "15": 10760,
+    "16": 10685,
+    "17": 10772,
+    "18": 10734,
+    "19": 10777,
+    "20": 10604,
+    "21": 10902,
+    "22": 10772,
+    "23": 10709,
+    "24": 10648,
+    "25": 10632,
+    "26": 10920,
+    "27": 10731,
+    "28": 10618,
+    "29": 10695,
+    "30": 10607
+  },
+  "state_payment_counts": [
+    {
+      "state": "AP",
+      "payment_mode": "COD",
+      "rows": 26777
+    },
+    {
+      "state": "AP",
+      "payment_mode": "Card",
+      "rows": 26620
+    },
+    {
+      "state": "AP",
+      "payment_mode": "Net Banking",
+      "rows": 26616
+    },
+    {
+      "state": "AP",
+      "payment_mode": "UPI",
+      "rows": 26465
+    },
+    {
+      "state": "AP",
+      "payment_mode": "Unknown",
+      "rows": 26409
+    },
+    {
+      "state": "AP",
+      "payment_mode": "Wallet",
+      "rows": 26903
+    },
+    {
+      "state": "DL",
+      "payment_mode": "COD",
+      "rows": 40301
+    },
+    {
+      "state": "DL",
+      "payment_mode": "Card",
+      "rows": 39876
+    },
+    {
+      "state": "DL",
+      "payment_mode": "Net Banking",
+      "rows": 39970
+    },
+    {
+      "state": "DL",
+      "payment_mode": "UPI",
+      "rows": 40112
+    },
+    {
+      "state": "DL",
+      "payment_mode": "Unknown",
+      "rows": 39706
+    },
+    {
+      "state": "DL",
+      "payment_mode": "Wallet",
+      "rows": 39868
+    },
+    {
+      "state": "GJ",
+      "payment_mode": "COD",
+      "rows": 26900
+    },
+    {
+      "state": "GJ",
+      "payment_mode": "Card",
+      "rows": 26616
+    },
+    {
+      "state": "GJ",
+      "payment_mode": "Net Banking",
+      "rows": 26516
+    },
+    {
+      "state": "GJ",
+      "payment_mode": "UPI",
+      "rows": 26566
+    },
+    {
+      "state": "GJ",
+      "payment_mode": "Unknown",
+      "rows": 26829
+    },
+    {
+      "state": "GJ",
+      "payment_mode": "Wallet",
+      "rows": 26692
+    },
+    {
+      "state": "HR",
+      "payment_mode": "COD",
+      "rows": 16835
+    },
+    {
+      "state": "HR",
+      "payment_mode": "Card",
+      "rows": 16709
+    },
+    {
+      "state": "HR",
+      "payment_mode": "Net Banking",
+      "rows": 16712
+    },
+    {
+      "state": "HR",
+      "payment_mode": "UPI",
+      "rows": 16767
+    },
+    {
+      "state": "HR",
+      "payment_mode": "Unknown",
+      "rows": 16662
+    },
+    {
+      "state": "HR",
+      "payment_mode": "Wallet",
+      "rows": 16498
+    },
+    {
+      "state": "KA",
+      "payment_mode": "COD",
+      "rows": 33485
+    },
+    {
+      "state": "KA",
+      "payment_mode": "Card",
+      "rows": 33463
+    },
+    {
+      "state": "KA",
+      "payment_mode": "Net Banking",
+      "rows": 33303
+    },
+    {
+      "state": "KA",
+      "payment_mode": "UPI",
+      "rows": 33435
+    },
+    {
+      "state": "KA",
+      "payment_mode": "Unknown",
+      "rows": 33482
+    },
+    {
+      "state": "KA",
+      "payment_mode": "Wallet",
+      "rows": 33335
+    },
+    {
+      "state": "MH",
+      "payment_mode": "COD",
+      "rows": 49906
+    },
+    {
+      "state": "MH",
+      "payment_mode": "Card",
+      "rows": 50059
+    },
+    {
+      "state": "MH",
+      "payment_mode": "Net Banking",
+      "rows": 49672
+    },
+    {
+      "state": "MH",
+      "payment_mode": "UPI",
+      "rows": 50123
+    },
+    {
+      "state": "MH",
+      "payment_mode": "Unknown",
+      "rows": 50057
+    },
+    {
+      "state": "MH",
+      "payment_mode": "Wallet",
+      "rows": 49953
+    },
+    {
+      "state": "MP",
+      "payment_mode": "COD",
+      "rows": 9996
+    },
+    {
+      "state": "MP",
+      "payment_mode": "Card",
+      "rows": 10136
+    },
+    {
+      "state": "MP",
+      "payment_mode": "Net Banking",
+      "rows": 9971
+    },
+    {
+      "state": "MP",
+      "payment_mode": "UPI",
+      "rows": 9924
+    },
+    {
+      "state": "MP",
+      "payment_mode": "Unknown",
+      "rows": 10098
+    },
+    {
+      "state": "MP",
+      "payment_mode": "Wallet",
+      "rows": 9879
+    },
+    {
+      "state": "Others",
+      "payment_mode": "COD",
+      "rows": 26559
+    },
+    {
+      "state": "Others",
+      "payment_mode": "Card",
+      "rows": 26647
+    },
+    {
+      "state": "Others",
+      "payment_mode": "Net Banking",
+      "rows": 26840
+    },
+    {
+      "state": "Others",
+      "payment_mode": "UPI",
+      "rows": 26768
+    },
+    {
+      "state": "Others",
+      "payment_mode": "Unknown",
+      "rows": 26290
+    },
+    {
+      "state": "Others",
+      "payment_mode": "Wallet",
+      "rows": 26568
+    },
+    {
+      "state": "PN",
+      "payment_mode": "COD",
+      "rows": 13235
+    },
+    {
+      "state": "PN",
+      "payment_mode": "Card",
+      "rows": 13347
+    },
+    {
+      "state": "PN",
+      "payment_mode": "Net Banking",
+      "rows": 13373
+    },
+    {
+      "state": "PN",
+      "payment_mode": "UPI",
+      "rows": 13160
+    },
+    {
+      "state": "PN",
+      "payment_mode": "Unknown",
+      "rows": 13328
+    },
+    {
+      "state": "PN",
+      "payment_mode": "Wallet",
+      "rows": 13316
+    },
+    {
+      "state": "RJ",
+      "payment_mode": "COD",
+      "rows": 10012
+    },
+    {
+      "state": "RJ",
+      "payment_mode": "Card",
+      "rows": 9996
+    },
+    {
+      "state": "RJ",
+      "payment_mode": "Net Banking",
+      "rows": 10032
+    },
+    {
+      "state": "RJ",
+      "payment_mode": "UPI",
+      "rows": 10144
+    },
+    {
+      "state": "RJ",
+      "payment_mode": "Unknown",
+      "rows": 10133
+    },
+    {
+      "state": "RJ",
+      "payment_mode": "Wallet",
+      "rows": 10129
+    },
+    {
+      "state": "TN",
+      "payment_mode": "COD",
+      "rows": 33355
+    },
+    {
+      "state": "TN",
+      "payment_mode": "Card",
+      "rows": 33214
+    },
+    {
+      "state": "TN",
+      "payment_mode": "Net Banking",
+      "rows": 33315
+    },
+    {
+      "state": "TN",
+      "payment_mode": "UPI",
+      "rows": 33341
+    },
+    {
+      "state": "TN",
+      "payment_mode": "Unknown",
+      "rows": 33350
+    },
+    {
+      "state": "TN",
+      "payment_mode": "Wallet",
+      "rows": 33145
+    },
+    {
+      "state": "UP",
+      "payment_mode": "COD",
+      "rows": 26879
+    },
+    {
+      "state": "UP",
+      "payment_mode": "Card",
+      "rows": 26717
+    },
+    {
+      "state": "UP",
+      "payment_mode": "Net Banking",
+      "rows": 26511
+    },
+    {
+      "state": "UP",
+      "payment_mode": "UPI",
+      "rows": 26807
+    },
+    {
+      "state": "UP",
+      "payment_mode": "Unknown",
+      "rows": 26908
+    },
+    {
+      "state": "UP",
+      "payment_mode": "Wallet",
+      "rows": 26656
+    },
+    {
+      "state": "WB",
+      "payment_mode": "COD",
+      "rows": 19881
+    },
+    {
+      "state": "WB",
+      "payment_mode": "Card",
+      "rows": 19866
+    },
+    {
+      "state": "WB",
+      "payment_mode": "Net Banking",
+      "rows": 19784
+    },
+    {
+      "state": "WB",
+      "payment_mode": "UPI",
+      "rows": 19939
+    },
+    {
+      "state": "WB",
+      "payment_mode": "Unknown",
+      "rows": 20170
+    },
+    {
+      "state": "WB",
+      "payment_mode": "Wallet",
+      "rows": 20083
+    }
+  ],
+  "segment_device_counts": [
+    {
+      "segment": "Basic",
+      "device": "Desktop",
+      "rows": 222198
+    },
+    {
+      "segment": "Basic",
+      "device": "Mobile",
+      "rows": 222232
+    },
+    {
+      "segment": "Basic",
+      "device": "Tablet",
+      "rows": 222154
+    },
+    {
+      "segment": "Premium",
+      "device": "Desktop",
+      "rows": 222570
+    },
+    {
+      "segment": "Premium",
+      "device": "Mobile",
+      "rows": 222679
+    },
+    {
+      "segment": "Premium",
+      "device": "Tablet",
+      "rows": 222456
+    },
+    {
+      "segment": "Standard",
+      "device": "Desktop",
+      "rows": 221769
+    },
+    {
+      "segment": "Standard",
+      "device": "Mobile",
+      "rows": 222187
+    },
+    {
+      "segment": "Standard",
+      "device": "Tablet",
+      "rows": 221755
+    }
+  ],
+  "device_mix_by_segment": {
+    "Basic": [
+      {
+        "device": "Desktop",
+        "rows": 222198,
+        "share_pct": 33.333833395341024
+      },
+      {
+        "device": "Mobile",
+        "rows": 222232,
+        "share_pct": 33.33893402781945
+      },
+      {
+        "device": "Tablet",
+        "rows": 222154,
+        "share_pct": 33.32723257683953
+      }
+    ],
+    "Premium": [
+      {
+        "device": "Desktop",
+        "rows": 222570,
+        "share_pct": 33.333582944563844
+      },
+      {
+        "device": "Mobile",
+        "rows": 222679,
+        "share_pct": 33.3499075190391
+      },
+      {
+        "device": "Tablet",
+        "rows": 222456,
+        "share_pct": 33.316509536397064
+      }
+    ],
+    "Standard": [
+      {
+        "device": "Desktop",
+        "rows": 221769,
+        "share_pct": 33.31310433506432
+      },
+      {
+        "device": "Mobile",
+        "rows": 222187,
+        "share_pct": 33.3758943445429
+      },
+      {
+        "device": "Tablet",
+        "rows": 221755,
+        "share_pct": 33.31100132039278
+      }
+    ]
+  },
+  "delivery_route_average_days": {
+    "Same state": 9.008839687147123,
+    "Different state": 8.998805864469832
+  },
+  "monsoon_average_delivery_days": {
+    "Monsoon": 9.001745636861745,
+    "Other months": 8.998717198261367
+  },
+  "seller_rating_return_correlation": -0.00010689868732804655,
+  "delivery_rating_correlation": 0.001347764803696914,
+  "segment_clv": {
+    "Premium": {
+      "users": 24032,
+      "average_3_year_spend": 11591.472798632247,
+      "total_spend": 278566274.29673016
+    },
+    "Basic": {
+      "users": 23896,
+      "average_3_year_spend": 11382.785795698888,
+      "total_spend": 272003049.37402064
+    },
+    "Standard": {
+      "users": 23852,
+      "average_3_year_spend": 11352.37876060879,
+      "total_spend": 270776938.19804084
+    }
+  },
+  "repeat_purchase": {
+    "unique_users": 481901,
+    "repeat_users": 448084,
+    "repeat_users_pct": 92.9825835596938,
+    "average_orders_per_user": 4.1502300264992185,
+    "maximum_orders_per_user": 15
+  },
+  "users_with_inconsistent_segment": 410121,
+  "stable_loyalty_summary": {
+    "Yes": {
+      "users": 93171,
+      "repeat_users": 81940,
+      "orders": 297475,
+      "average_orders": 3.1927853087334044,
+      "repeat_rate_pct": 87.94582005130351
+    },
+    "No": {
+      "users": 94126,
+      "repeat_users": 82809,
+      "orders": 301150,
+      "average_orders": 3.1994348001614856,
+      "repeat_rate_pct": 87.97675456303253
+    }
+  },
+  "customers_by_state": {
+    "KA": 164684,
+    "TN": 164023,
+    "MH": 224390,
+    "HR": 90601,
+    "PN": 73685,
+    "Others": 136522,
+    "WB": 106327,
+    "AP": 136363,
+    "DL": 189809,
+    "GJ": 136702,
+    "RJ": 56932,
+    "UP": 136720,
+    "MP": 56473
+  },
+  "extremes": {
+    "final_price_over_50000_rows": 20,
+    "delivery_over_30_days_rows": 0,
+    "session_over_5_hours_rows": 0,
+    "zero_gst_rows": 0,
+    "negative_shipping_rows": 10003,
+    "gst_mismatch_over_1_cent_rows": 999908
+  }
+}
